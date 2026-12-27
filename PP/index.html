@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тестирование по С++</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <main>
+
+
+        <div class="main_container">
+
+            
+            <div class="side_panel">
+
+                <div class="side_panel_title">
+                    <div class="logo">&lt;/&gt;</div>
+                    <p>C++ Тестирование</p>
+                </div>
+
+                <div class="menu">
+                    <p class="button_title">Меню</p>
+
+                    <div class="menu_buttons">
+                        <button class="active" data-page="home" aria-label="Главная" data-tooltip="Перейти на главную страницу">
+                            <span class="bi bi-house"></span>
+                            <p>Главная</p>
+                        </button>
+                        <button data-page="themes" aria-label="Темы" data-tooltip="Посмотреть темы тестов">
+                            <span class="bi bi-list"></span>
+                             <p>Темы</p>
+                        </button>
+                        <button data-page="achievements" aria-label="Достижения" data-tooltip="Посмотреть достижения и награды">
+                            <span class="bi bi-award"></span> 
+                            <p>Достижения</p>
+                        </button>
+                        <button data-page="statistics" aria-label="Статистика" data-tooltip="Посмотреть результаты пройденных тестов">
+                            <span class="bi bi-bar-chart"></span>
+                             <p>Статистика</p>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="bottom">
+                    <div class="side_panel_bottom">
+                    <h1>Продолжай учиться!</h1>
+                    <p>Каждый тест приближает тебя к заветной цели.</p>
+                    </div>
+                </div>
+                
+                
+                
+            </div>
+
+
+            <div class="main_panel">
+                <section class="page active" id="home">
+
+                    <div class="main_panel_title">
+                        <div class="logo">&lt;/&gt;</div>
+                        <div class="title"><p>Проверка знаний по языку программирования С++</p></div>
+                        <div class="text"><p>Проверь свои знания языка программирования C++. <br>Проверь себя по темам и посмотри, что стоит повторить.</p></div>
+                    </div>
+
+                    <div class="main_panel_info">
+
+                        <div class="blocks">
+
+                            <div class="stats_card">
+                                <h2>5</h2>
+                                <p>тем</p>
+                            </div>
+
+                            <div class="stats_card">
+                                <h2>3</h2>
+                                <p>уровня сложности</p>
+                            </div>
+                            
+                            <div class="stats_card">
+                                <h2>300</h2>
+                                <p>вопросов</p>
+                            </div>
+
+                            <div class="stats_card">
+                                <h2>7</h2>
+                                <p>достижений</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="future_test">
+                        <h2>Как устроено тестирование</h2>
+
+
+                        <div class="future_test_cards">
+
+                            <div class="future_card">
+
+                                <div class="icon_i1">
+                                    <i class="bi bi-book half" style="color:#015776"></i>
+                                </div>
+
+                                
+                                <div class="info">
+
+                                <h3>Проверь знания</h3>
+                                <p>Тесты с вопросами по лексемам языка, основным алгоритмам, работе с массивами, строками, использованию функций.</p>
+                                
+                                </div>
+                                
+                            </div>
+
+                            <div class="future_card">
+
+                                <div class="icon_i2"><i class="bi bi-bar-chart-line" style="color:#322697"></i></div>
+                                
+                                <div class="info">
+                                    
+                                <h3>Следи за прогрессом</h3>
+                                <p>После прохождения каждого теста сохраняются тема, сложность, дата и время, результат. Всё отображается в статистике.</p>
+                                
+                                </div>
+                                
+                            </div>
+
+                            <div class="future_card">
+
+                                <div class="icon_i3"><i class="bi bi-award" style="color:#D9A441"></i></div>
+                                
+                                <div class="info">
+                                    
+                                <h3>Накапливай достижения</h3>
+                                <p>Достижения за скорость, точность, сложные тесты и прохождение всех тем.</p>
+                                
+                                </div>
+                                
+                            </div>
+
+                            <div class="future_card">
+
+                                <div class="icon_i4"><i class="bi bi-card-list" style="color:#4C9A79"></i></div>
+                                
+                                <div class="info">
+                                    
+                                    
+                                    <h3>Тренируйся постепенно</h3>
+                                    <p>Каждая тема содержит три уровня сложности: легкий, средний и сложный. Начни с простого и двигайся дальше.</p>
+                                
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+
+
+                    </div>
+
+                    <div class="tips">
+                    <h2>Советы для занятий</h2>
+
+                    <div class="tips_list">
+                        <div class="tip">
+                            <i class="bi bi-check-lg"></i>
+                            <p>Начинай с легкого уровня теста и не бойся ошибаться: будет отображён верный ответ.</p>
+                        </div>
+
+                        <div class="tip">
+                            <i class="bi bi-check-lg"></i>
+                            <p>Если в теме допущено много ошибок, изучи теорию и пройди тест заново.</p>
+                        </div>
+
+                        <div class="tip">
+                            <i class="bi bi-check-lg"></i>
+                            <p>Переходи к сложному тесту, когда легкий и средний проходишь без ошибок.</p>
+                        </div>
+
+                        <div class="tip">
+                            <i class="bi bi-check-lg"></i>
+                            <p>Заходи понемногу, но регулярно: так знания закрепляются лучше.</p>
+                        </div>
+                    </div>
+                </div>
+                </section>
+
+                <section class="page" id="themes">
+                    <div class="tests_panel">
+
+                        <h1>Темы</h1>
+                        <p>Выбери тему и пройди тестирование</p>
+
+                        <div class="tests">
+
+                            <div class="theme">
+                                <div class="logo_back">
+                                    <div class="first_logo">
+                                    <i class="bi bi-file-earmark-code-fill"></i>
+                                    </div>
+                                </div>
+                                <div class="info">
+                                    <h2>Лексемы языка С++</h2>
+                                    <p>Ключевые слова, идентификаторы, литералы, операторы</p>
+                                </div>
+                                <div class="SAD">
+                                    <button class="simple">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Лёгкий</p>
+                                        </div>
+                                        
+                                    </button>
+                                    <button class="average">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Средний</p>
+                                        </div>
+                                    </button>
+                                    <button class="difficult">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Сложный</p>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="theme">
+                                
+                                <div class="logo_back">
+                                    <div class="first_logo">
+                                    <i class="bi bi-diagram-3-fill"></i>
+                                    </div>
+                                </div>
+                                <div class="info">
+                                    <h2>Алгоритмы</h2>
+                                    <p>Линейные, разветвляющиеся (if, switch), циклические (for, while, do while)</p>
+                                </div>
+                                <div class="SAD">
+                                    <button class="simple">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Лёгкий</p>
+                                        </div>
+                                    </button>
+                                    <button class="average">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Средний</p>
+                                        </div>
+                                    </button>
+                                    <button class="difficult">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Сложный</p>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="theme">
+                                <div class="logo_back">
+                                    <div class="first_logo">
+                                    <i class="bi bi-grid-1x2-fill"></i>
+                                    </div>
+                                </div>
+                                <div class="info">
+                                    <h2>Структурный тип данных "Массивы"</h2>
+                                    <p>Инициализация массивов, ввод/вывод элементов массива, действие над элементами массива</p>
+                                </div>
+                                <div class="SAD">
+                                    <button class="simple">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Лёгкий</p>
+                                        </div>
+                                    </button>
+                                    <button class="average">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Средний</p>
+                                        </div>
+                                    </button>
+                                    <button class="difficult">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Сложный</p>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="theme">
+                                <div class="logo_back">
+                                    <div class="first_logo">
+                                    <i class="bi bi-file-text-fill"></i>
+                                    </div>
+                                </div>
+                                <div class="info">
+                                    <h2>Строки</h2>
+                                    <p>Принципы обработки строк, стандартные процедуры и функции их обработки</p>
+                                </div>
+                                <div class="SAD">
+                                    <button class="simple">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Лёгкий</p>
+                                        </div>
+                                    </button>
+                                    <button class="average">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Средний</p>
+                                        </div>
+                                    </button>
+                                    <button class="difficult">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Сложный</p>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="theme">
+                                <div class="logo_back">
+                                    <div class="first_logo">
+                                    <i class="bi bi-box-fill"></i>
+                                    </div>
+                                </div>
+                                <div class="info">
+                                    <h2>Функции</h2>
+                                    <p>Создание и вызов функций, их параметры и аргументы</p>
+                                </div>
+                                <div class="SAD">
+                                    <button class="simple">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Лёгкий</p>
+                                        </div>
+                                    </button>
+                                    <button class="average">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Средний</p>
+                                        </div>
+                                        
+                                    </button>
+                                    <button class="difficult">
+                                        <div class="container_p_test">
+                                            <div class="circle"></div>
+                                            <p>Сложный</p>
+                                        </div>
+                                        
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="page" id="achievements">
+
+                    <div class="achievements_panel">
+
+                        <h1>Достижения</h1>
+                        <p>Выполняй задания и открывай новые награды!</p>
+
+                        <div class="achievement_grid">
+
+                            <!-- 1. Первый шаг -->
+                            <div class="achievement_card locked" data-achievement="first">
+                                <div class="achievement_icon">
+                                    <i class="bi bi-flag-fill"></i>
+                                </div>
+                                <div class="achievement_info">
+                                    <h3>Первый шаг</h3>
+                                    <p>Пройди свой первый тест.</p>
+                                    <span>Не получено</span>
+                                </div>
+                                <div class="achievement_status">
+                                    <i class="bi bi-lock-fill"></i>
+                                </div>
+                            </div>
+
+                            <!-- 2. Перфекционист -->
+                            <div class="achievement_card locked" data-achievement="perfect">
+                                <div class="achievement_icon">
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <div class="achievement_info">
+                                    <h3>Перфекционист</h3>
+                                    <p>Набери 100% в любом тесте.</p>
+                                    <span>Не получено</span>
+                                </div>
+                                <div class="achievement_status">
+                                    <i class="bi bi-lock-fill"></i>
+                                </div>
+                            </div>
+
+                            <!-- 3. Марафонец -->
+                            <div class="achievement_card locked" data-achievement="marathon">
+                                <div class="achievement_icon">
+                                    <i class="bi bi-lightning-fill"></i>
+                                </div>
+                                <div class="achievement_info">
+                                    <h3>Марафонец</h3>
+                                    <p>Пройди 5 тестов.</p>
+                                    <span>Не получено</span>
+                                </div>
+                                <div class="achievement_status">
+                                    <i class="bi bi-lock-fill"></i>
+                                </div>
+                            </div>
+
+                            <!-- 4. Универсал -->
+                            <div class="achievement_card locked" data-achievement="universal">
+                                <div class="achievement_icon">
+                                    <i class="bi bi-mortarboard-fill"></i>
+                                </div>
+                                <div class="achievement_info">
+                                    <h3>Универсал</h3>
+                                    <p>Пройди тесты по всем 5 темам.</p>
+                                    <span>Не получено</span>
+                                </div>
+                                <div class="achievement_status">
+                                    <i class="bi bi-lock-fill"></i>
+                                </div>
+                            </div>
+
+                            <!-- 5. Знаток C++ -->
+                            <div class="achievement_card locked" data-achievement="expert">
+                                <div class="achievement_icon">
+                                    <i class="bi bi-code-slash"></i>
+                                </div>
+                                <div class="achievement_info">
+                                    <h3>Знаток C++</h3>
+                                    <p>Набери не менее 80% на среднем уровне.</p>
+                                    <span>Не получено</span>
+                                </div>
+                                <div class="achievement_status">
+                                    <i class="bi bi-lock-fill"></i>
+                                </div>
+                            </div>
+
+                            <!-- 6. Кентавр -->
+                            <div class="achievement_card locked" data-achievement="centaur">
+                                <div class="achievement_icon">
+                                    <i class="bi bi-trophy-fill"></i>
+                                </div>
+                                <div class="achievement_info">
+                                    <h3>Кентавр</h3>
+                                    <p>Пройди сложный тест по выбранной теме.</p>
+                                    <span>Не получено</span>
+                                </div>
+                                <div class="achievement_status">
+                                    <i class="bi bi-lock-fill"></i>
+                                </div>
+                            </div>
+
+                            <!-- 7. Спидранер -->
+                            <div class="achievement_card locked" data-achievement="speed">
+                                <div class="achievement_icon">
+                                    <i class="bi bi-stopwatch-fill"></i>
+                                </div>
+                                <div class="achievement_info">
+                                    <h3>Спидранер</h3>
+                                    <p>Пройди сложный тест за установленное время.</p>
+                                    <span>Не получено</span>
+                                </div>
+                                <div class="achievement_status">
+                                    <i class="bi bi-lock-fill"></i>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="page" id="statistics">
+
+                    <div class="statistics_panel">
+
+                        <h1>Статистика</h1>
+                        <p>История пройденных тестов</p>
+
+                        <div class="statistics_table">
+
+                            <div class="statistics_header">
+                                <span>№</span>
+                                <span>Тема</span>
+                                <span>Сложность</span>
+                                <span>Дата и время</span>
+                                <span>Результат</span>
+                            </div>
+
+                            <div id="statisticsList">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                
+                <section class="page" id="TEST">
+
+                    <div class="TESTS_panel">
+
+                        <h1 id="TESTTitle">Тест</h1>
+                        <p id="TESTLevel">Уровень сложности</p>
+
+                        <div class="TEST_timer" id="TESTTimer">
+                            <p>Таймер только для достижения «Спидранер»</p>
+                            <span id="timerText">05:00</span>
+                        </div>
+
+                        <div class="TEST_progress">
+                            <div class="TEST_progress_fill"></div>
+                        </div>
+
+                        <p class="TEST_question_number">Вопрос 1 из 10</p>
+
+                        <div class="TEST_question">
+                            <h2>Что такое идентификатор в C++?</h2>
+                            <p class="TEST_hint"></p>
+                        </div>
+
+                        <div class="TEST_answers">
+
+                            <button>Название переменной или функции</button>
+
+                            <button>Специальный символ</button>
+
+                            <button>Команда для завершения программы</button>
+
+                            <button>Тип данных</button>
+
+                        </div>
+
+                        <button class="TEST_next">Ответить</button>
+
+                        <div class="TEST_result" id="TESTResult" style="display: none;">
+                            <div class="result_top">
+                                <div class="result_icon"><i class="bi bi-trophy-fill"></i></div>
+                                <div class="result_text">
+                                    <p class="result_caption">ТЕСТ ЗАВЕРШЁН</p>
+                                    <h2 id="resultTitle">Есть куда расти!</h2>
+                                    <p id="resultDescription">Повтори тему и попробуй пройти тест ещё раз.</p>
+                                </div>
+                            </div>
+
+                            <div class="result_middle">
+                                <div class="result_circle">
+                                    <svg class="result_circle_svg" viewBox="0 0 160 160" aria-hidden="true">
+                                        <circle class="result_circle_track" cx="80" cy="80" r="70"></circle>
+                                        <circle class="result_circle_fill" id="resultCircle" cx="80" cy="80" r="70"></circle>
+                                    </svg>
+                                    <div class="result_circle_inner">
+                                        <strong id="resultPercent">0%</strong>
+                                        <span>ТВОЙ РЕЗУЛЬТАТ</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="result_stats">
+                                <div class="result_stat correct_stat">
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <div><strong id="resultCorrect">0</strong><span>Правильных</span></div>
+                                </div>
+                                <div class="result_stat wrong_stat">
+                                    <i class="bi bi-x-circle-fill"></i>
+                                    <div><strong id="resultWrong">0</strong><span>Ошибок</span></div>
+                                </div>
+                                <div class="result_stat total_stat">
+                                    <i class="bi bi-list-check"></i>
+                                    <div><strong id="resultTotal">0</strong><span>Всего вопросов</span></div>
+                                </div>
+                            </div>
+
+                            <div class="result_actions">
+                                <button class="result_retry" id="resultRetry"><i class="bi bi-arrow-repeat"></i> Пройти ещё раз</button>
+                                <button class="result_themes" id="resultThemes">К выбору тем</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+    <footer>
+
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

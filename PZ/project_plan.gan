@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Разработка интернет-ресурса по C++" company="" webLink="http://" view-date="2026-11-30" view-index="0" gantt-divider-location="336" resource-divider-location="300" version="3.3.3330" locale="ru_RU">
+    <description/>
+    <view zooming-state="default:3" id="gantt-chart">
+        <field id="tpd3" name="Название" width="182" order="0"/>
+        <field id="tpd4" name="Дата начала" width="69" order="1"/>
+        <field id="tpd5" name="Дата окончания" width="69" order="2"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Имя" width="210" order="0"/>
+        <field id="1" name="Стандартная роль" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="1" uid="b32b5ad6b94e4109b44e0f2dd6cd85ab" name="1. Титульный лист" color="#8cb6ce" meeting="false" start="2026-12-01" duration="1" complete="100" expand="true"/>
+        <task id="2" uid="a2cfd62347e74713837b5b1bc55e4e79" name="2. 2 листа Содержания" color="#8cb6ce" meeting="false" start="2026-12-01" duration="1" complete="100" expand="true"/>
+        <task id="3" uid="d6a546d797a84127a04c31f04af30474" name="3. Введение" color="#8cb6ce" meeting="false" start="2026-12-02" duration="2" complete="100" expand="true"/>
+        <task id="4" uid="55077bf790cc48a785b0e292bdb88d79" name="4. Разработка постановки задачи" color="#8cb6ce" meeting="false" start="2026-12-03" duration="2" complete="100" expand="true"/>
+        <task id="5" uid="dbfc0c08320e462182c50607d21a1a63" name="5. Разработка ДВИ" color="#8cb6ce" meeting="false" start="2026-12-04" duration="2" complete="100" expand="true"/>
+        <task id="6" uid="913fcdea9a27418abfa41f87b44710c2" name="6. Инструменты разработки" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="100" expand="true"/>
+        <task id="7" uid="587eb2f3dcec4a14a5f09bd2049328e7" name="7. Выбор стратегии разработки" color="#8cb6ce" meeting="false" start="2026-12-08" duration="1" complete="100" expand="true"/>
+        <task id="8" uid="ed848e8f6be2434b8ffc8dd17de49db2" name="8. Составление плана и графика работы над проектом" color="#8cb6ce" meeting="false" start="2026-12-08" duration="1" complete="100" expand="true"/>
+        <task id="9" uid="fb8ef31b62d64b61b4fbc06258762ac1" name="9. Проектирование системы меню" color="#8cb6ce" meeting="false" start="2026-12-09" duration="2" complete="0" expand="true"/>
+        <task id="10" uid="bb8870f5fd724a0dabc66bdcf18e7955" name="10. Проектирование пользовательского интерфейса" color="#8cb6ce" meeting="false" start="2026-12-09" duration="2" complete="0" expand="true"/>
+        <task id="11" uid="392969b8e1494ae5901071660861c558" name="11. Разработка модели данных" color="#8cb6ce" meeting="false" start="2026-12-10" duration="2" complete="0" expand="true"/>
+        <task id="12" uid="d5e594f2340f4681ba63079381f99341" name="12. Разработка UML-диаграмм" color="#8cb6ce" meeting="false" start="2026-12-11" duration="2" complete="0" expand="true"/>
+        <task id="13" uid="73a48c79a2ae44419c90883c56559274" name="13. Разработка ТЗ" color="#8cb6ce" meeting="false" start="2026-12-14" duration="1" complete="0" expand="true"/>
+        <task id="14" uid="76bcf4535754422f961252bbed78b654" name="14. Контроль разработки программы" color="#8cb6ce" meeting="false" start="2026-12-14" duration="5" complete="0" expand="true"/>
+        <task id="15" uid="d068988824234ea3b31bfef6e5544fde" name="15. Руководство программиста" color="#8cb6ce" meeting="false" start="2026-12-21" duration="1" complete="0" expand="true"/>
+        <task id="16" uid="14b4042636044258b477bbf7a17ed7bc" name="16. Разработка диаграммы компонентов" color="#8cb6ce" meeting="false" start="2026-12-21" duration="1" complete="0" expand="true"/>
+        <task id="17" uid="ce96a1a97ce14fa0aaa685f4b0b9f28d" name="17. Приложение А Листинг программы" color="#8cb6ce" meeting="false" start="2026-12-22" duration="1" complete="0" expand="true"/>
+        <task id="18" uid="72bf71e30d6847c688c86dff4dcfb0c9" name="18. Разработка плана тестирования" color="#8cb6ce" meeting="false" start="2026-12-22" duration="1" complete="0" expand="true"/>
+        <task id="19" uid="33b4a7aa7f5847abb1ebcbbb14e194cd" name="19. Тестирование" color="#8cb6ce" meeting="false" start="2026-12-23" duration="2" complete="0" expand="true"/>
+        <task id="20" uid="d2e323b9124449aeb27f68541b7d1860" name="20. Оценка качества" color="#8cb6ce" meeting="false" start="2026-12-24" duration="1" complete="0" expand="true"/>
+        <task id="21" uid="ee2c85e9b7c1493d92b2e557a42f3c5a" name="21. Разработка руководства пользователя" color="#8cb6ce" meeting="false" start="2026-12-24" duration="1" complete="0" expand="true"/>
+        <task id="22" uid="d3ee341f4cee4d59bdcd23f444296298" name="22. Заключение" color="#8cb6ce" meeting="false" start="2026-12-25" duration="1" complete="0" expand="true"/>
+        <task id="23" uid="caee262f0ec243059593cf54c3735eab" name="23. Список использованных источников" color="#8cb6ce" meeting="false" start="2026-12-25" duration="1" complete="0" expand="true"/>
+        <task id="24" uid="69e61967eed443cd948ba41191faec5b" name="24. Подготовка сообщения" color="#8cb6ce" meeting="false" start="2026-12-25" duration="1" complete="0" expand="true"/>
+        <task id="25" uid="9da725fdf57244aaa61eeb0464835860" name="25. Подготовка доклада" color="#8cb6ce" meeting="false" start="2026-12-25" duration="1" complete="0" expand="true"/>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
